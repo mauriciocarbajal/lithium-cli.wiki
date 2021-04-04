@@ -1,10 +1,7 @@
-# lithium-cli
-This mini project consist of a CLI virtual MIDI controller, developed in nodejs.
-
-## What can I do?
+## What can you do?
 Besides playing voicings aware chords, you will be able to make your ear familiar with basic music harmony.
 
-## How do I use it?
+## How do you use it?
 First, some basic theory: `I IIm IIIm IV V7 VIm VIIØ` are the diatonic chords of a major scale.
 
 For instance, chords for C major scale: `C Dm Em F G7 Am BØ`
@@ -81,13 +78,13 @@ m => EmØ (IIØ)
 Now you are all set to play the song above:
 
 ```
-1  ⇧6  6  4  v  b  5  m  1
+1  ⇧6  6  4  v  b  5  b  1
 ```
 Video here: https://vimeo.com/494868069
 
 Can you notice the different nature of those chords played when you pressed `v` and `b`?
 
-This way of borrowing major chords from the minor tonality always makes me think of Nirvana (and the jigglypuff song).
+Borrowing major chords from the minor tonality is reflected on its peculiar melody, which was an unsolved mystery to me in my teen years.
 
 ## Adding melodies
 You can play a melody in the keyboard using the z row and the a row 🎹:
@@ -98,12 +95,12 @@ a s d f g h j k l
 
 The `asd` row has the diatonic scale of the key you're in, so those notes probably go well if you are playing diatonic chords. 
 
-There are some rules here, but explore and see how they sound to you. What sounds nice and why?
+There are some rules here, but instead explore and see how each note go with each chord. What sounds nice to you?
 
 ## Thoughts
 This weird user interface will help you to think of chords as a function inside a tonality where they belong to.
 
-This is a small tool for exploring harmony, starting from the very basic `I IV V7 I` progressions. You can try some harmonic changes that still might be difficult for you to play in your preferred instrument. Hopefully you can find some new musical ideas to chase afterwards.
+It was created as a small tool to explore harmony, starting from the very basic `I IV V7 I` progressions. You can explore some harmonic changes that still might be difficult for you to play in your preferred instrument. Hopefully you can find some new musical ideas to chase afterwards.
 
 To exit press `ctrl + c`
 
