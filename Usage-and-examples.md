@@ -87,7 +87,7 @@ Can you notice the different nature of those chords played when you pressed `v` 
 Borrowing major chords from the minor tonality is reflected on its peculiar melody, which was an unsolved mystery to me in my teen years.
 
 ## Adding melodies
-You can play a melody in the keyboard using the z row and the a row 🎹:
+You can play a melody in the keyboard using the `asd` row and the `qwerty` row 🎹:
 ```
  w e   t y u   o p
 a s d f g h j k l
