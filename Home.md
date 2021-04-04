@@ -1,8 +1,8 @@
 # lithium-cli
-This mini project consist of a virtual MIDI instrument with CLI interface, developed in nodejs.
+This mini project consist of a CLI virtual MIDI controller, developed in nodejs.
 
 ## What can I do?
-Besides playing voicings-aware chords, you will be able to make your ear familiar with basic music harmony.
+Besides playing voicings aware chords, you will be able to make your ear familiar with basic music harmony.
 
 ## How do I use it?
 First, some basic theory: `I IIm IIIm IV V7 VIm VIIØ` are the diatonic chords of a major scale.
@@ -68,13 +68,13 @@ When we're in a major key (such as D major), we can borrow chords from the minor
 You can find those chords in the `z x c v b n m` row.
 
 ```
-z => Eb (IVm)
-x => Fm
-c => Gm
-v => Ab
-b => Bb7
-n => Cm
-m => DØ (IIØ)
+z => F
+x => Gm (IVm)
+c => Am
+v => Bb
+b => C7
+n => Dm
+m => EmØ (IIØ)
 ```
 
 ### Ready?
@@ -87,13 +87,13 @@ Video here: https://vimeo.com/494868069
 
 Can you notice the different nature of those chords played when you pressed `v` and `b`?
 
-This way of borrowing major chords from the minor tonality always makes me think of Nirvana. Or Jigglypuff song, to be honest.
+This way of borrowing major chords from the minor tonality always makes me think of Nirvana (and the jigglypuff song).
 
 ## Adding melodies
 You can play a melody in the keyboard using the z row and the a row 🎹:
 ```
- w e   t y u   o p   ] \
-a s d f g h j k l ; '
+ w e   t y u   o p
+a s d f g h j k l
 ```
 
 The `asd` row has the diatonic scale of the key you're in, so those notes probably go well if you are playing diatonic chords. 
@@ -122,7 +122,7 @@ The whole day through
 x    b  1         6
 Just an old sweet song
 
-2             5     3(or ⇧C)  ⇧2 
+2             5     3(or ⇧z)  ⇧2 
 Keeps Georgia on my mind...
 
 2  5  ⇧1  1
